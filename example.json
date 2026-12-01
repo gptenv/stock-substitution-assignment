@@ -1,0 +1,56 @@
+{
+  "request": {
+    "stock": [
+      {
+        "sku": "A",
+        "units": 2
+      },
+      {
+        "sku": "B",
+        "units": 3
+      }
+    ],
+    "demand": [
+      {
+        "id": "flex",
+        "units": 3,
+        "acceptable_skus": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "id": "A-only",
+        "units": 2,
+        "acceptable_skus": [
+          "A"
+        ]
+      }
+    ]
+  },
+  "result": {
+    "fulfilled_units": 5,
+    "lines": [
+      {
+        "id": "flex",
+        "assignments": [
+          {
+            "sku": "B",
+            "units": 3
+          }
+        ],
+        "short_units": 0
+      },
+      {
+        "id": "A-only",
+        "assignments": [
+          {
+            "sku": "A",
+            "units": 2
+          }
+        ],
+        "short_units": 0
+      }
+    ]
+  }
+}
